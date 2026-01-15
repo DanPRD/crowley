@@ -1,0 +1,6 @@
+crowley
+notes/
+.clangd
+compile*
+.cache
+.cache/*
