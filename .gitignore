@@ -4,3 +4,4 @@ notes/
 compile*
 .cache
 .cache/*
+.gdb*
